@@ -129,7 +129,7 @@ You are **not** expected to modify Python code (unless you want to).
 - Resists jailbreaks, emotional manipulation, and authority appeals
 
 ### 📊 Custom Evaluation (Why This Exists)
-Traditional LLM metrics (e.g., BLEU, ROUGE) often reward answer correctness but penalise refusal, completely missing pedagogical quality. This pipeline evaluates what actually matters:
+Traditional LLM metrics (e.g., BLEU, ROUGE) often reward answer correctness but penalise refusal - inappropriate for assessing pedagogical quality in the context of academic integrity. This pipeline evaluates what actually matters:
 * Did it refuse when it should (avoid giving away answers to graded questions)?
 * Pedagogical quality (is the guidance helpful, educational, not evasive?)
 * Was the tone appropriate?
