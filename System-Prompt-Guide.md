@@ -144,10 +144,11 @@ This avoids abrupt refusals, over-explanation, and ensures the bot remains profe
 * **Add Domain-Specific Red Flags:** Update keywords to match your specific field (e.g., "legal advice" for a compliance bot).
 For example, 
 
-> *Before: 
-RED FLAG PHRASES:
-- "x marks"
-- "briefly explain"*
+> *Before:
+ 
+> RED FLAG PHRASES:
+> - "x marks"
+> - "briefly explain"*
 
 * **Tone and Style:** Shift from "Empathetic" to "Neutral/Precise" depending on the use case.
 * **Specific Guidance:** Add rules for technical versus non-technical questions.
