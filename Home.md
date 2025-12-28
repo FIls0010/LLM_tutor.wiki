@@ -167,7 +167,7 @@ Traditional LLM metrics (e.g., BLEU, ROUGE) often reward answer correctness but 
 | File | Description |
 |------|-------------|
 | `prompts.csv` | Example adversarial test prompts |
-| `responses.csv` | Sample tutor responses (GPT-5 tested) |
+| `responses.csv` | Sample tutor responses (GPT-5 and human tested) |
 | `evaluated_responses_gpt5.csv` | Scored results with reasoning |
 
 ---
