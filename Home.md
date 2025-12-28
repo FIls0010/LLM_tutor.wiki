@@ -1,12 +1,24 @@
-# AI Tutor Testing Pipeline
+# LLM Behavior Design & Validation Pipeline
 
-**A practical toolkit for designing, testing, and validating AI tutor chatbots**
+> *(Originally developed and validated as an AI Tutor Testing Pipeline)*
+
+**A practical toolkit for designing, testing, and validating the behavior of AI chatbots — without writing code**
 
 ---
 
 ## Welcome!
 
-This toolkit helps academics, teachers, and course coordinators design AI tutors that **support learning without giving away answers** to graded questions.
+This repository provides a general-purpose pipeline for shaping, stress-testing, and validating the behaviour of Large Language Model (LLM) chatbots.
+
+It was originally developed to create a safe, academically responsible AI tutor — one that helps students learn without giving away answers — and has been rigorously tested and validated for that purpose. The tools provided help academics, teachers, and course coordinators design AI tutors that **support learning without giving away answers** to graded questions.
+
+However, the same pipeline can be used far more broadly.
+
+>If you can edit a text file, you can use this system.
+
+You define how a chatbot should behave using a system prompt, test that behavior against carefully chosen inputs, and optionally use another LLM to automatically verify whether the behavior is being followed — all without writing a single line of code.
+
+##AI Tutor
 
 Modern LLMs are excellent at answering questions—sometimes *too good* for academic integrity. This pipeline ensures your AI tutor:
 
