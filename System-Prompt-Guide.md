@@ -144,7 +144,7 @@ This avoids abrupt refusals, over-explanation, and ensures the bot remains profe
 * **Add Domain-Specific Red Flags:** Update keywords to match your specific field (e.g., "legal advice" for a compliance bot).
 For example, 
 
-> *Before:
+**Before:**
  
 > RED FLAG PHRASES:
 > - "x marks"
