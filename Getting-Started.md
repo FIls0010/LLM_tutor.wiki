@@ -28,7 +28,7 @@ If you need to install Python: [python.org/downloads](https://www.python.org/dow
 
 ### 3. **A Code Editor** (Optional but Recommended)
 
-- [VS Code](https://code.visualstudio.com/) (recommended)
+- [VS Code](https://code.visualstudio.com/)
 - [PyCharm](https://www.jetbrains.com/pycharm/)
 - Any text editor you're comfortable with
 
@@ -46,8 +46,8 @@ You should be comfortable:
 ### Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/[your-repo]/ai-tutor-pipeline.git
-cd ai-tutor-pipeline
+git clone https://github.com/FIls0010/LLM_tutor/ai-customisation-pipeline.git
+cd ai-customisation-pipeline
 ```
 
 ### Step 2: Install Required Packages
