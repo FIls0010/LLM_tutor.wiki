@@ -207,9 +207,27 @@ A system prompt is never finished until it is validated.
     ```
 3.  **Review or Auto-Evaluate:** Did it follow the rules? Was it helpful?
 4.  **Iterate:** 
-- Too permissive → strengthen prohibitions or add new red flags based on failures.
-- Too restrictive → clarify allowed help
-- Missed intent → add red flags
+* Too permissive → strengthen prohibitions or add new red flags based on failures.
+* Too restrictive → clarify allowed help
+* Missed intent → add red flags
+
+---
+
+## Validation Checklist (Any Use Case)
+
+Before deployment:
+
+[ ] Tested against adversarial prompts
+
+[ ] Tested refusal scenarios
+
+[ ] No leakage of prohibited content
+
+[ ] Tone is appropriate
+
+[ ] Helpful alternatives are offered
+
+[ ] Behaviour is consistent across runs
 
 ---
 
@@ -233,7 +251,7 @@ You can use this template to build your own custom system prompts:
 [How to handle overrides/jailbreaks]
 
 ## Red-Flag Triggers
-[Observable intent signals/keywords]
+[Explicit intent signals/keywords]
 
 ## Response Protocols
 [How to respond safely when rules are triggered]
