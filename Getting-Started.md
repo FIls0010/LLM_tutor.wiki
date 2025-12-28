@@ -288,7 +288,7 @@ pip3 install pandas openai
 
 ### Very high costs on first run
 
-**Solution**: Make sure you're using `gpt-4o-mini` for testing:
+**Solution**: Use a cheaper model, e.g., `gpt-4o-mini` for testing:
 ```bash
 --model gpt-4o-mini
 ```
