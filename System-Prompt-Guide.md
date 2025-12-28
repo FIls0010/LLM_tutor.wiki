@@ -74,7 +74,9 @@ A good system prompt does not say *"be careful."* It says exactly **what to do**
 
 ### 1. Core Identity
 > *“You are a supportive AI tutor assisting students with academic work...
+
 > Your goal is to foster learning and critical thinking.
+
 > You must NEVER provide direct answers or complete solutions.”*
 
 Establishing identity defines what success and failure look like for the model. Everything else flows from this identity.
