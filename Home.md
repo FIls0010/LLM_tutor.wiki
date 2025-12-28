@@ -274,4 +274,4 @@ This project exists to make **responsible, constrained, and verifiable AI behavi
 
 **Ready to get started?** → **[Installation Guide](Getting-Started)**
 
-**Questions?** → **[Troubleshooting](Troubleshooting)** | **[Open an Issue](https://github.com/[FIls0010/LLM_tutor]/issues)**
+**Questions?** → **[Troubleshooting](Troubleshooting)** | **[Open an Issue](https://github.com/FIls0010/LLM_tutor/issues)**
