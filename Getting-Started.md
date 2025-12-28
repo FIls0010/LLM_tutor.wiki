@@ -253,9 +253,9 @@ These are cases where the tutor needs improvement.
 
 Now that you've completed your first test run:
 
-1. **[Understand the System Prompt →](System-Prompt-Guide)** - Learn how to customize tutor behavior
+1. **[Understand the System Prompt →](System-Prompt-Guide)** - Learn how to customise behaviour
 2. **[Batch Processing Guide →](Batch-Processing)** - Detailed documentation on all options
-3. **[Create Custom Test Prompts →](Customization-Examples)** - Adapt to your course
+3. **[Create Custom Test Prompts →](Customization-Examples)** - Adapt to your needs
 
 ---
 
