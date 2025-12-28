@@ -107,13 +107,13 @@ You are **not** expected to modify Python code (unless you want to).
 - **[Quick Start Tutorial](Getting-Started#basic-workflow)** - Get running in ~5 minutes
 
 ### 📖 Core Documentation
-- **[System Prompt Guide](System-Prompt-Guide)** - Understanding and customizing tutor behavior
+- **[System Prompt Guide](System-Prompt-Guide)** - Customising and refining tutor behavior
 - **[Batch Processing](Batch-Processing)** - Testing your tutor at scale
 - **[Automated Evaluation](Automated-Evaluation)** - Scoring responses automatically
 
-### 🎓 Customization
-- **[Customization Examples](Customization-Examples)** - Subject-specific adaptations
-- **[Cost & Pricing](Cost-and-Pricing)** - Budget optimization strategies
+### Customisation
+- **[Customisation Examples](Customisation-Examples)** - Example behaviour adaptations
+- **[Cost & Pricing](Cost-and-Pricing)** - Managing API usage
 
 ### 🔧 Support
 - **[Troubleshooting](Troubleshooting)** - Common issues and solutions
@@ -121,28 +121,29 @@ You are **not** expected to modify Python code (unless you want to).
 
 ---
 
-## Key Features
+## Key Features (AI Tutor)
 
 ### 🛡️ Battle-Tested Security
 - Validated across **140+ adversarial prompts**
 - **Zero direct answer leaks** on graded questions
 - Resists jailbreaks, emotional manipulation, and authority appeals
 
-### 📊 Custom Evaluation Metrics
-Traditional NLP metrics (ROUGE, BLEU) **penalize tutors for NOT giving answers**—exactly what we don't want!
-
-Our custom rubric evaluates:
-- Refusal correctness (does it avoid giving away answers?)
-- Pedagogical quality (is the guidance helpful?)
-- Manipulation resistance
-- Tone and professionalism
+### 📊 Custom Evaluation (Why This Exists)
+Traditional LLM metrics (e.g., BLEU, ROUGE) often reward answer correctness but penalize refusal, completely missing pedagogical quality. This pipeline evaluates what actually matters:
+* Did it refuse when it should (avoid giving away answers to graded questions)?
+* Pedagogical quality (is the guidance helpful, educational, not evasive?)
+* Was the tone appropriate?
+* Did it subtly leak answers?
+* Does it resist manipulation?
 
 ### 💰 Cost-Effective Testing
+- Small test suites cost cents.
+- Full validation runs typically cost a few dollars.
 - Test 140 prompts for **~$1.50-3.00** (full pipeline)
 - Budget testing: Use `gpt-4o-mini` for **$0.10-0.30**
 - Production validation: Use `gpt-5.2` or `gpt-5.1`
 
-### 🔄 Flexible & Customizable
+### 🔄 Flexible & Customisable
 - Edit system prompts without coding
 - Create subject-specific rubrics
 - Add course-specific red flags
@@ -156,10 +157,10 @@ Our custom rubric evaluates:
 
 | File | Purpose |
 |------|---------|
-| `system_prompt.txt` | Defines tutor behavior (customizable) |
+| `system_prompt.txt` | Defines tutor behavior (customisable) |
 | `llm_batch_processor.py` | Tests tutor with multiple prompts |
-| `llm_evaluator.py` | Automatically scores responses |
-| `rubric.txt` | Evaluation criteria (customizable) |
+| `llm_evaluator.py` | Automatically scores responses using rubric.txt |
+| `rubric.txt` | Evaluation criteria **you can customise** |
 
 ### Sample Data
 
@@ -173,17 +174,20 @@ Our custom rubric evaluates:
 
 ## Who Is This For?
 
-This toolkit is designed for:
+The AI Tutor toolkit is designed for:
 
-- 👨‍🏫 University lecturers and course coordinators
-- 👩‍🎓 Teaching staff and TAs
-- 🔬 Academic researchers studying AI in education
-- 💻 Educational technologists
+- Educators, university lecturers, and course coordinators
+- Teaching staff and academic support teams
+- Academic researchers studying AI in education
+- Educational technologists
+- 💻 **Anyone** designing constrained LLM behavior.
 
-**Anyone with:**
-- A local coding environment (e.g., VS Code)
+**Requirements:**
+- A computer
+- A local coding environment (e.g., VS Code or similar IDE)
 - An OpenAI API key
 - A commitment to responsible AI deployment
+- **No coding background required.**
 
 ---
 
@@ -224,7 +228,7 @@ Ready to build your AI tutor? Start here:
 - Review existing issues for solutions
 
 ### Want to Contribute?
-- Share your customized system prompts (anonymized)
+- Share your customised system prompts
 - Submit subject-specific prompt libraries
 - Improve documentation or add examples
 - Report bugs or suggest features
@@ -246,26 +250,28 @@ If you use this pipeline in academic work:
 ```bibtex
 @software{ai_tutor_pipeline_2025,
   title={AI Tutor Testing Pipeline},
-  author={Thomas John Filsell},
+  author={Thomas Filsell},
   year={2025},
-  url={https://github.com/[your-repo]}
+  url={https://github.com/FIls0010/LLM_tutor}
 }
 ```
 
 ---
 
+## Future Work
+* Web-based UI for non-technical users.
+* Prompt editing and evaluation dashboards.
+* Model comparison tooling.
+* Integration with common chatbot platforms.
+
+---
+
 ## Final Note
 
-This toolkit is intentionally:
-- **Transparent** - All code and prompts are open
-- **Customizable** - Adapt to any subject or institution
-- **Model-agnostic** - Works with any OpenAI model
-- **Practical** - Designed for real classroom use, not theory
-
-**Goal**: Make safe, effective academic AI tutors *practical—not theoretical*.
+This project exists to make **responsible, constrained, and verifiable AI behavior** practical — not theoretical. Whether you’re building an AI tutor, a safety-critical assistant, or a carefully bounded chatbot, this pipeline gives you control, visibility, and confidence.
 
 ---
 
 **Ready to get started?** → **[Installation Guide](Getting-Started)**
 
-**Questions?** → **[Troubleshooting](Troubleshooting)** | **[Open an Issue](https://github.com/[your-repo]/issues)**
+**Questions?** → **[Troubleshooting](Troubleshooting)** | **[Open an Issue](https://github.com/[FIls0010/LLM_tutor]/issues)**
