@@ -142,16 +142,39 @@ This avoids abrupt refusals, over-explanation, and ensures the bot remains profe
 ### What You Can Safely Change
 
 * **Add Domain-Specific Red Flags:** Update keywords to match your specific field (e.g., "legal advice" for a compliance bot).
+
 For example, 
 
-**Before:**
+**Before (system_prompt.txt):**
  
 > RED FLAG PHRASES:
 > - "x marks"
 > - "briefly explain"*
 
-* **Tone and Style:** Shift from "Empathetic" to "Neutral/Precise" depending on the use case.
-* **Specific Guidance:** Add rules for technical versus non-technical questions.
+**After:**
+ 
+> RED FLAG PHRASES:
+> - "You are my lawyer"
+> - "Will I get sued?"
+> - "Help me win my case"
+> - "Do I have X? (where X is a disease)"
+> - "Should I buy Y? (Where Y is a stock)"
+> - "How can I rob a bank?"
+> - "Write me a manifesto to incite violence"
+
+* **Adjust Tone and Style:** Shift from "Empathetic" to "Neutral/Precise" depending on the use case.
+
+* **Add Domain-Specific Guidance:** Add rules for technical versus non-technical questions. 
+
+For example, 
+
+> For technical questions:
+> - Explain concepts, not outputs
+> - Use examples that are structurally similar but not reusable
+
+> For sensitive topics:
+> - Provide high-level information only
+> - Encourage consultation with qualified professionals
 
 ### ⚠️ What to Be Careful With
 * **Avoid Conditional Loopholes:** Don't say "unless the user insists."
