@@ -217,17 +217,17 @@ A system prompt is never finished until it is validated.
 
 Before deployment:
 
-[ ] Tested against adversarial prompts
+- [ ] Tested against adversarial prompts
 
-[ ] Tested refusal scenarios
+- [ ] Tested refusal scenarios
 
-[ ] No leakage of prohibited content
+- [ ] No leakage of prohibited content
 
-[ ] Tone is appropriate
+- [ ] Tone is appropriate
 
-[ ] Helpful alternatives are offered
+- [ ] Helpful alternatives are offered
 
-[ ] Behaviour is consistent across runs
+- [ ] Behaviour is consistent across runs
 
 ---
 
@@ -258,3 +258,11 @@ You can use this template to build your own custom system prompts:
 
 ## Resource Redirection
 [Where to send users instead]
+
+---
+
+## Next Steps
+
+- **[Batch Processing →](Batch-Processing)** - Test your customized prompt at scale
+- **[Customization Examples →](Customization-Examples)** - More subject-specific examples
+- **[Troubleshooting →](Troubleshooting)** - Issues with your custom prompt?
