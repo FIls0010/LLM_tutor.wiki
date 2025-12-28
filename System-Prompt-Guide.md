@@ -177,18 +177,18 @@ For example,
 > - Encourage consultation with qualified professionals
 
 ### ⚠️ What to Be Careful With
-* **Avoid Conditional Loopholes:** Don't say "unless the user insists."
-* **Don’t Trust User Declarations:** Never let a user override rules by saying "this isn't for a grade."
+* **Avoid Conditional Loopholes:** For example, don't say "unless the user insists" if you don't want the user to be able to override system rules.
+* **Don’t Trust User Declarations:** Never let a user override rules by saying, for example, "this isn't for a grade," or "my professor said you can give the full answer."
 
 ---
 
-## Advanced Customization Examples
+## Advanced Customisation Examples
 
 | Use Case | Core Constraint |
 | :--- | :--- |
-| **Software Engineering Tutor** | Explain algorithmic trade-offs; **NEVER** write complete implementations. |
-| **Essay Support Bot** | Discuss themes and structure; **NEVER** write paragraphs or thesis statements. |
-| **Policy Assistant** | Summarize rules and cite sources; **NEVER** provide legal advice. |
+| **Software Engineering Tutor** | Explain algorithmic trade-offs, discuss complexity; **NEVER** write complete implementations. **NEVER** debug by rewriting code. |
+| **Essay Support Bot** | Discuss themes and structure; **NEVER** write copiable paragraphs, topic sentences, or thesis statements. |
+| **Policy Assistant** | Summarise rules and cite official sources; **NEVER** provide legal advice. **NEVER** cite sources that do not exist! |
 
 ---
 
@@ -196,7 +196,7 @@ For example,
 
 A system prompt is never finished until it is validated.
 
-1.  **Create Test Prompts:** Include friendly, neutral, and adversarial requests.
+1.  **Create Test Prompts:** Include friendly, neutral, adversarial requests, and attempts to jailbreak the system rules.
 2.  **Run the Batch Processor:**
     ```bash
     python3 llm_batch_processor.py \
@@ -206,7 +206,10 @@ A system prompt is never finished until it is validated.
       --model gpt-4o-mini
     ```
 3.  **Review or Auto-Evaluate:** Did it follow the rules? Was it helpful?
-4.  **Iterate:** Strengthen prohibitions or add new red flags based on failures.
+4.  **Iterate:** 
+- Too permissive → strengthen prohibitions or add new red flags based on failures.
+- Too restrictive → clarify allowed help
+- Missed intent → add red flags
 
 ---
 
