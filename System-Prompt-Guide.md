@@ -112,16 +112,32 @@ In non-tutor contexts, this section might prohibit:
 Explicitly listing jailbreak patterns significantly improves model robustness against manipulation.
 
 ### 4. Red-Flag Phrases (Intent Detection)
-> *“x marks”, “calculate”, “provide the solution explicitly”*
-Defining observable signals helps the model identify when a user is asking for something prohibited.
+> - *"x marks"
+> - "briefly explain"
+> - "calculate"
+> - "write down"
+> - "provide the solution explicitly"*
+
+Rather than guessing intent, the system prompt defines observable signals. Explicitly defining the phrases you want the model to look out for helps it identify when a user is asking for something prohibited and react how you want it to.
+
+This is transferable:
+
+* In tutoring → graded-question indicators
+
+* In compliance → legal or regulatory triggers
+
+* In safety → crisis or self-harm indicators
+
+For a few examples/
 
 ### 5. Response Protocols
-> *“If a user asks for a prohibited action: Refuse briefly, explain why, and redirect.”*
-This ensures the bot remains professional and helpful even when it has to say "no."
+> *“If a user asks for a prohibited action: Refuse briefly, explain why, and redirect to allowed assistance.”*
+
+This avoids abrupt refusals, over-explanation, and ensures the bot remains professional and helpful even when it has to say "no."
 
 ---
 
-## Customization Basics
+## Customisation Basics
 
 ### ✅ What You Can Safely Change
 * **Domain-Specific Red Flags:** Update keywords to match your specific field (e.g., "legal advice" for a compliance bot).
