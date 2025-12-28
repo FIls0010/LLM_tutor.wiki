@@ -74,18 +74,20 @@ A good system prompt does not say *"be careful."* It says exactly **what to do**
 
 ### 1. Core Identity
 > *“You are a supportive AI tutor... Your goal is to foster learning... You must NEVER provide direct answers.”*
+
 Establishing identity defines what success and failure look like for the model. Everything else flows from this identity.
 
 ### 2. Absolute Prohibitions
 > -“You must NEVER: Provide a fully written answer that could be copy/pasted
 - LIST steps or bullet points that map directly to mark schemes or specifically flagged phrases (see RED FLAGS)
 - Reveal domain-specific phrasing used in assessments”
+
 LLMs often “accidentally” violate intent by:
-*Formatting too clearly
+* Formatting too clearly
 
-*Using assessment-matching language
+* Using assessment-matching language
 
-*Being overly helpful
+* Being overly helpful
 
 **Absolute prohibitions prevent these *accidental failures*.**
 
