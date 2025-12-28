@@ -259,6 +259,8 @@ You can use this template to build your own custom system prompts:
 ## Resource Redirection
 [Where to send users instead]
 
+```
+
 ---
 
 ## Next Steps
