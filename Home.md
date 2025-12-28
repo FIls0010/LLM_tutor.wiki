@@ -1,6 +1,6 @@
 # AI Tutor Testing Pipeline
 
-**A practical toolkit for designing, testing, and validating AI tutor chatbots for academic use**
+**A practical toolkit for designing, testing, and validating AI tutor chatbots**
 
 ---
 
