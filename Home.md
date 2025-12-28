@@ -72,19 +72,39 @@ You are **not** expected to modify Python code (unless you want to).
 
 ### The Pipeline
 
-1. **Define behavior**: Edit `system_prompt.txt` to specify how your tutor should act
-2. **Stress-test**: Run `llm_batch_processor.py` with test prompts (friendly, adversarial, manipulative)
-3. **Evaluate**: Use `llm_evaluator.py` to automatically score responses against a custom rubric
-4. **Iterate**: Refine your system prompt based on results
-5. **Deploy**: Use your validated prompt in any chatbot platform
+### In Plain Language
+1.  **Describe how your chatbot should behave** → Edit `system_prompt.txt` (or provide your own text file)
+2.  **Test that behaviour** → Provide prompts designed to test, trick, or break it.
+3.  **Review the responses** → Manually (via CSV output), or automatically using an **LLM-as-judge**.
+4.  **Refine the behaviour** → Adjust the system prompt or evaluation rubric.
+5.  **Deploy with confidence** → Once you're happy with your chatbot's behaviour, use the validated system prompt in your chatbot platform.
+
+---
+
+## What This Is (and Isn’t)
+
+### ✅ This toolkit does:
+* Shape chatbot behaviour via system prompts.
+* Test responses at scale using CSV inputs.
+* Record refusals, errors, and token usage.
+* Automatically evaluate behavior using custom rubrics.
+* Support iterative refinement.
+
+### ❌ This toolkit does not:
+* Provide a chatbot UI or frontend.
+* Replace your LMS or chatbot platform.
+* Generate direct answers to graded questions (AI Tutor)
+* Require you to train or fine-tune models.
+
+*Think of this as a behaviour design, testing, and validation layer — not the chatbot itself.*
 
 ---
 
 ## Quick Links
 
-### 🚀 Getting Started
-- **[Getting Started Guide](Getting-Started)** - Install, setup, and first run
-- **[Quick Start Tutorial](Getting-Started#basic-workflow)** - Get running in 5 minutes
+### 🚀 Getting Started 
+- **[Getting Started Guide](Getting-Started)** - Install, setup, and first run for non-technical users
+- **[Quick Start Tutorial](Getting-Started#basic-workflow)** - Get running in ~5 minutes
 
 ### 📖 Core Documentation
 - **[System Prompt Guide](System-Prompt-Guide)** - Understanding and customizing tutor behavior
