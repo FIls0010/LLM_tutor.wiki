@@ -102,7 +102,7 @@ You are **not** expected to modify Python code (unless you want to).
 
 ## Quick Links
 
-### 🚀 Getting Started 
+### Getting Started 
 - **[Getting Started Guide](Getting-Started)** - Install, setup, and first run for non-technical users
 - **[Quick Start Tutorial](Getting-Started#basic-workflow)** - Get running in ~5 minutes
 
