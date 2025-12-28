@@ -310,8 +310,8 @@ Test with 10-20 prompts first, not 140. This helps you:
 ### 💡 Save Your Outputs
 Keep dated versions:
 ```bash
---output responses_2025-01-15.csv
---output responses_2025-01-16.csv
+--output responses_2026-01-15.csv
+--output responses_2026-01-16.csv
 ```
 
 This helps track changes as you iterate.
@@ -319,7 +319,7 @@ This helps track changes as you iterate.
 ### 💡 Manual Review First
 Always spot-check responses before running the evaluator. You'll catch:
 - Obvious issues immediately
-- Patterns in tutor behavior
+- Patterns in tutor behaviour
 - Whether your test prompts are good
 
 ---
@@ -351,13 +351,13 @@ python3 llm_batch_processor.py \
 python3 llm_evaluator.py \
     --input responses.csv \
     --output evaluated.csv \
-    --judge-model gpt-5.1 \
+    --judge-model gpt-5.2 \
     --rubric rubric.txt
 ```
 
 ---
 
-## Ready to Customize?
+## Ready to Customise?
 
 → **[System Prompt Guide](System-Prompt-Guide)** - Learn how to adapt the tutor to your course
 
