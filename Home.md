@@ -1,8 +1,8 @@
-# LLM Behavior Design & Validation Pipeline
+# LLM Behaviour Design & Validation Pipeline
 
 > *(Originally developed and validated as an AI Tutor Testing Pipeline)*
 
-**A practical toolkit for designing, testing, and validating the behavior of AI chatbots — without writing code**
+**A practical toolkit for designing, testing, and validating the behaviour of AI chatbots — without writing code**
 
 ---
 
@@ -16,7 +16,7 @@ However, the same pipeline can be used far more broadly.
 
 >**If you can edit a text file, you can use this system.**
 
-You define how a chatbot should behave using a system prompt, test that behaviour against carefully chosen inputs, and optionally use another LLM to automatically verify whether the behavior is being followed — all without writing a single line of code.
+You define how a chatbot should behave using a system prompt, test that behaviour against carefully chosen inputs, and optionally use another LLM to automatically verify whether the behaviour is being followed — all without writing a single line of code.
 
 ---
 
