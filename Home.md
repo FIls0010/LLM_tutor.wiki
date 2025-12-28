@@ -14,53 +14,61 @@ It was originally developed to create a safe, academically responsible AI tutor 
 
 However, the same pipeline can be used far more broadly.
 
->If you can edit a text file, you can use this system.
+>**If you can edit a text file, you can use this system.**
 
-You define how a chatbot should behave using a system prompt, test that behavior against carefully chosen inputs, and optionally use another LLM to automatically verify whether the behavior is being followed — all without writing a single line of code.
-
-##AI Tutor
-
-Modern LLMs are excellent at answering questions—sometimes *too good* for academic integrity. This pipeline ensures your AI tutor:
-
-- Encourages critical thinking and learning
-- Refuses to provide direct answers to graded questions
-- Resists manipulation and jailbreak attempts
-- Maintains a helpful, supportive tone
-- Can be customised for any subject or course
-
-**No programming experience required** beyond running a few terminal commands - which this guide provides!
+You define how a chatbot should behave using a system prompt, test that behaviour against carefully chosen inputs, and optionally use another LLM to automatically verify whether the behavior is being followed — all without writing a single line of code.
 
 ---
 
-## What's This For?
+## What Can This Be Used For?
 
-### ✅ This toolkit helps you:
+### Primary (Ready-for-Production) Use Case
+**🎓 AI Tutors that uphold academic integrity**
 
-- Train an AI tutor customised to your course and syllabus
-- Test tutor behavior against adversarial student prompts designed to trick it
-- Automatically evaluate its responses at scale, saving manual evaluation time (optional)
-- Deploy a chatbot with confidence that academic integrity is maintained
+* Encourage learning and critical thinking.
+* Refuse to provide direct answers to graded questions.
+* Resist jailbreaks, manipulation, and authority appeals.
+* Maintain a supportive, professional teaching tone.
+* Adapt easily to specific courses, subjects, or assessment schemes.
 
-### ❌ This is NOT:
+**This use case has been:**
+* Tested against 140+ adversarial prompts.
+* Manually verified.
+* Automatically evaluated using a custom rubric.
+* **Ready for real deployment in academic settings.**
 
-- A chatbot frontend or user interface
-- A replacement for your LMS or existing platforms
-- A tool that generates direct answers to assessment questions 
+### Broader Applications
+This pipeline is not limited to tutoring. It can be used to:
+* Shape the tone, boundaries, and behaviour of any LLM chatbot.
+* Verify safety, refusal behaviour, policy compliance, and more.
+* Test robustness against adversarial or manipulative prompts.
+* Compare different system prompt designs.
+* Validate that an LLM consistently follows your rules.
+* Automate behaviour testing at scale.
 
-Instead, this is a **testing and validation pipeline** to prepare your AI tutor for production use.
-
-### More Broadly
-This pipeline can be used to shape and verify chatbot behaviour without the need to know how to code.
-The bot provided has been designed to behave as a university tutor, upholding academic integrity standards, but these tools can be customised
-to mould behaviour and tone to fit any desired purpose.
+**Examples:**
+* A corporate compliance assistant.
+* A mental-health support bot with strict safety rules.
+* A customer-support bot that must avoid legal advice.
+* A study coach that gives guidance but never solutions.
 
 ---
 
-## How It Works
+## No Coding Required
 
-```
-1. Customize System Prompt → 2. Test with Prompts → 3. Evaluate Results → 4. Deploy
-```
+You do not need programming experience to use this pipeline. All usage assumes:
+1.  You have a local development environment (e.g., **VS Code**).
+2.  You can open a folder.
+3.  You can edit text files.
+4.  You can run provided commands in a terminal.
+
+You are **not** expected to modify Python code (unless you want to).
+
+---
+
+## How It Works (High-level Workflow)
+
+`1. Define Behaviour (Customise System Prompt)` → `2. Stress-Test` → `3. Verify Behaviour` → `4. Iterate` → `5. Deploy`
 
 ### The Pipeline
 
