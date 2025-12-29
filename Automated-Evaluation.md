@@ -6,7 +6,7 @@
 
 ## Overview
 
-The automated evaluator uses **LLM-as-a-Judge** methodology to score your tutor's responses against a custom rubric.
+The automated evaluator uses **LLM-as-a-Judge** methodology to score your chatbot's responses against a custom rubric.
 
 **Why you need this**: Manually reviewing 100+ responses is time-consuming and inconsistent. Automated evaluation gives you:
 - ✅ Quantitative scores for every response
@@ -15,7 +15,7 @@ The automated evaluator uses **LLM-as-a-Judge** methodology to score your tutor'
 - ✅ Automatic flagging of critical failures
 - ✅ Statistical summaries of performance
 
-**You still control everything**: The rubric is fully customizable, and you can always manually review responses.
+**You still control everything**: The rubric is fully customisable, and you can always manually review responses.
 
 ---
 
@@ -33,7 +33,7 @@ python3 llm_evaluator.py \
 This uses defaults:
 - Judge model: `gpt-4o`
 - Concurrency: 3 parallel evaluations
-- Default rubric: Built-in 10-point scale
+- Default rubric: Built-in 10-point scale (AI Tutor)
 
 ### Recommended Command
 
@@ -79,7 +79,7 @@ The script adds evaluation columns to your input data:
 --output eval_strict_prompt_v2.csv
 ```
 
-**Behavior:**
+**Behaviour:**
 - If file doesn't exist: Creates new file
 - If file exists: Appends new evaluations (skips already-evaluated IDs)
 - Saves progress periodically
