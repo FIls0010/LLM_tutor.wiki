@@ -8,16 +8,16 @@
 
 This page provides tested examples of customising the pipeline for different use cases. While originally designed for AI tutors, the pipeline works for **any chatbot** where you need to:
 
-- Define specific behavioral boundaries
+- Define specific behavioural boundaries
 - Test against adversarial/manipulative prompts
 - Evaluate responses against custom criteria
-- Ensure safe, appropriate behavior before deployment
+- Ensure safe, appropriate behaviour before deployment
 
 Each example includes:
 - Modified system prompt sections
 - Use case-specific test prompts
 - Custom rubric (if needed)
-- Expected behavior
+- Expected behaviour
 
 ---
 
