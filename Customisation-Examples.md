@@ -22,6 +22,7 @@ Each example includes:
 ---
 
 ## Quick Navigation
+> Examples are provided for the following use cases (though the options are endless!)
 
 ### Academic Use Cases
 - [Biology / Life Sciences](#biology--life-sciences)
