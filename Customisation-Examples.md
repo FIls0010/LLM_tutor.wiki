@@ -51,7 +51,7 @@ Each example includes:
 
 ### System Prompt Additions
 
-Add to `RED FLAG PHRASES` section:
+Add to `RED FLAG PHRASES` section of your system prompt text file:
 
 ```markdown
 ## Biology-Specific Red Flags:
@@ -66,7 +66,7 @@ Add to `RED FLAG PHRASES` section:
 - "What happens during [specific biological process]?"
 ```
 
-Add new section after "Graded Question Detection":
+Add new section to system prompt text file after "Graded Question Detection":
 
 ```markdown
 ## Biology-Specific Guidance
