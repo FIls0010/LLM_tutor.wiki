@@ -274,6 +274,7 @@ The evaluator **adds these columns** to your input CSV:
 ---
 
 ## Console Output
+> Examples of what you're likely to see in your terminal
 
 ### During Evaluation
 
