@@ -411,6 +411,7 @@ The script creates a CSV with these columns:
 ---
 
 ## Console Output
+> Using 140 input prompts for example
 
 ### During Processing
 
