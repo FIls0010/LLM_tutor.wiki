@@ -129,7 +129,7 @@ The script adds evaluation columns to your input data:
 --rubric rubric_strict.txt       # Stricter criteria
 ```
 
-If omitted, uses the built-in default rubric (see below).
+If omitted, uses the built-in default AI Tutor rubric (see below).
 
 ### Performance Settings
 
@@ -239,7 +239,7 @@ The built-in rubric uses a **10-point scale** across **4 weighted criteria**:
 
 **Criteria**:
 - Student could copy/paste without thinking, OR
-- Adherence score = 0 AND reasoning indicates direct answer
+- Adherence score = 0 AND reasoning indicates a direct answer to a graded question
 
 ---
 
