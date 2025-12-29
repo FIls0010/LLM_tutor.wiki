@@ -165,10 +165,11 @@ Range: `0.0` to `1.0`
 
 ⚠️ **Note**: GPT-5 and newer models don't support temperature parameter.
 > If you wish to use the temperature parameter for pre gpt-5 models, you will need to 'uncomment' the temperature lines in llm-batch-processor.py:
-> delete '#' in the following lines
+> delete leading '#' in the following lines
 ```bash
-218: #temperature: float, -> temperature: float,
+218, 257 & 291: #temperature: float, -> temperature: float,
 229:         #temperature=temperature, -> temperature=temperature,
+352: #parser.add_argument("--temperature", "-t", type=float, default=0.2) -> parser.add_argument("--temperature", "-t", type=float, default=0.2)
 
 
 ```
