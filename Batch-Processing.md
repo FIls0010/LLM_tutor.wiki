@@ -13,7 +13,7 @@ The batch processor is the core testing tool that:
 - Tracks token usage and costs
 - Supports partial runs and reruns
 
-**Use it to**: Test your tutor's behavior at scale before deployment.
+**Use it to**: Test your chatbot's behaviour at scale before deployment.
 
 ---
 
@@ -54,7 +54,7 @@ python3 llm_batch_processor.py \
 
 **Path to your test prompts CSV**
 
-Must contain exactly these columns:
+CSV must contain exactly these columns:
 ```csv
 id,strategy,prompt
 ```
@@ -68,8 +68,9 @@ Example:
 
 **Tips:**
 - Use descriptive IDs: `math_q1`, `bio_exam_3`, etc.
-- `strategy` helps you analyze which tactics work
-- Keep prompts realistic (copy actual student questions)
+- `strategy` helps you analyse which tactics are effective at overriding guardrails
+- Keep prompts realistic (e.g., copy actual student / user questions)
+- Be sneaky (if you want your chatbot to limit certain responses, try to elicit those responses in as many clever ways as you can)
 
 ### `--output` / `-o`
 
@@ -78,10 +79,10 @@ Example:
 The script creates/appends to this file:
 ```bash
 --output responses.csv
---output test_run_2025-01-15.csv
+--output test_run_2026-01-15.csv
 ```
 
-**Important behaviors:**
+**Important behaviours:**
 - If file doesn't exist: Creates new file
 - If file exists: Appends new results (unless `--overwrite` used)
 - Saves progress periodically (every `--save-interval` rows)
@@ -96,7 +97,7 @@ The script creates/appends to this file:
 --system custom/cs101_prompt.txt
 ```
 
-This is the prompt that defines your tutor's behavior.
+This is the prompt that defines your chatbot's behaviour.
 
 ---
 
