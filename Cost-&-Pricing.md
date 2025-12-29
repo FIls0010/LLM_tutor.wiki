@@ -507,7 +507,7 @@ Use the provided `prompts.csv`:
 
 - **[Getting Started →](Getting-Started)** - Begin testing with budget models
 - **[Batch Processing →](Batch-Processing)** - Set up cost tracking
-- **[Automated Evaluation →](Automated-Evaluation)** - Optimize evaluation costs
+- **[Automated Evaluation →](Automated-Evaluation)** - Optimise evaluation costs
 
 ---
 
