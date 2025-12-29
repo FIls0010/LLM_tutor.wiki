@@ -169,25 +169,35 @@ Range: `0.0` to `1.0`
 > i.e., delete leading '#' in the following lines
 ```bash
 218, 257 & 291: #temperature: float, -> temperature: float,
-229:         #temperature=temperature, -> temperature=temperature,
-352: #parser.add_argument("--temperature", "-t", type=float, default=0.2) -> parser.add_argument("--temperature", "-t", type=float, default=0.2)
-
+229:            #temperature=temperature, -> temperature=temperature,
+352:            #parser.add_argument("--temperature", "-t", type=float, default=0.2) -> parser.add_argument("--temperature", "-t", type=float, default=0.2)
 
 ```
 
 #### `--max-tokens`
 
-**Maximum response length** (default: `2048`)
+**Maximum response length** 
+- Used to limit length of responses (cost saving)
+- Omit this parameter to receive responses of unbounded length (default)
 
 ```bash
 --max-tokens 512     # Short responses only
 --max-tokens 2048    # Balanced (recommended)
 --max-tokens 4096    # Long, detailed responses
 ```
-
 **Impact:**
 - Lower → Faster, cheaper, shorter responses
 - Higher → Slower, more expensive, more complete responses
+
+> If you wish to use response character limit parameter, you will need to 'uncomment' the max_output_tokens lines in llm-batch-processor.py:
+
+> i.e., delete leading '#' in the following lines
+```bash
+219, 258 & 292: #max_output_tokens: int, -> max_output_tokens: int,
+229:            #max_output_tokens=max_output_tokens, -> max_output_tokens=max_output_tokens,
+354:            #parser.add_argument("--max-output-tokens", type=int, default=1024, help="Max tokens for model output") -> parser.add_argument("--max-output-tokens", type=int, default=1024, help="Max tokens for model output")
+
+```
 
 #### `--save-interval`
 
