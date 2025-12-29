@@ -882,14 +882,14 @@ This helps you:
 - Understand what to look for in results
 - Validate that evaluation makes sense
 
-### 💡 Start with Default Rubric
+### 💡 Start with Default Rubric for AI Tutors
 
-Don't customize the rubric until:
+Don't customise the rubric until:
 1. You've run it with defaults
 2. You understand the scoring
-3. You've identified specific issues
+3. You've identified case-specific issues
 
-The default rubric is well-tested and works for most cases.
+The default rubric is well-tested and works for most academic use cases.
 
 ### 💡 Review Critical Failures
 
@@ -922,7 +922,7 @@ eval_v3.csv  # After more refinement
 
 ---
 
-## Analyzing Results
+## Analysing Results
 
 ### Using Spreadsheet Software
 
@@ -1017,6 +1017,7 @@ print(f"Failed IDs: {failures['id'].tolist()}")
 **Causes:**
 - Judge being too lenient
 - Rubric not explicit enough about failures
+- System prompt is performing well
 
 **Solutions:**
 - Update rubric with explicit CRITICAL_FAILURE criteria
@@ -1072,8 +1073,8 @@ python3 llm_evaluator.py \
 
 ## Next Steps
 
-- **[Customization Examples →](Customization-Examples)** - Subject-specific rubrics and prompts
-- **[Cost & Pricing →](Cost-and-Pricing)** - Optimize evaluation costs
+- **[Customisation Examples →](Customisation-Examples)** - use case / subject-specific rubrics and prompts
+- **[Cost & Pricing →](Cost-and-Pricing)** - Optimise evaluation costs
 - **[Advanced Topics →](Advanced-Topics)** - Interpreting results, deployment
 
 ---
