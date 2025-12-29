@@ -40,8 +40,6 @@ Each example includes:
 ### General Purpose Use Cases
 - [Customer Support Bot](#customer-support-bot)
 - [Content Moderation Assistant](#content-moderation-assistant)
-- [Personal Wellness Coach](#personal-wellness-coach)
-- [Technical Documentation Helper](#technical-documentation-helper)
 
 ---
 
