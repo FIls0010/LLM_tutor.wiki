@@ -8,7 +8,7 @@
 
 ### Preparing for Deployment
 
-Once you've validated your tutor through testing:
+Once you've validated your chatbot through testing:
 
 **Checklist:**
 - [ ] Tested with 100+ diverse prompts
