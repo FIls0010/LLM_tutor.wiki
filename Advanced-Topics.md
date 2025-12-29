@@ -485,58 +485,29 @@ Use REST API or Building Blocks.
    - Control for other variables
    - Measure via pre/post tests
 
-2. **Optimal Tutor Behavior**
+2. **Optimal Tutor Behaviour**
    - Test different levels of guidance
    - Measure learning vs. satisfaction trade-offs
    - Find optimal balance
 
 3. **Student Interaction Patterns**
-   - Analyze conversation logs
+   - Analyse conversation logs
    - Identify successful learning strategies
    - Detect struggling students early
 
 4. **Prompt Engineering**
    - Systematically vary system prompt elements
-   - Measure impact on tutor behavior
+   - Measure impact on tutor behaviour
    - Develop best practices
 
 ---
 
-### Publishing Results
-
-**If publishing research using this pipeline:**
-
-**Methods section should include:**
-- System prompt (in appendix)
-- Test prompts used
-- Models and parameters
-- Evaluation rubric
-- Inter-rater reliability measures
-- Statistical methods
-
-**Reproducibility:**
-- Share anonymised test prompts
-- Share evaluation rubric
-- Document all parameters
-- Provide sample conversations
-
-**Citation:**
-```bibtex
-@software{ai_tutor_pipeline_2025,
-  title={AI Tutor Testing Pipeline},
-  author={Thomas Filsell},
-  year={2025},
-  url={https://github.com/[your-repo]}
-}
-```
-
----
 
 ## Scaling to Multiple Courses
 
 **Managing 10+ AI tutors:**
 
-### Centralized Template
+### Centralised Template
 
 ```
 templates/
@@ -599,7 +570,7 @@ echo "All courses tested!"
 def cs_code_metric(response):
     """
     Custom metric: Count code blocks in response
-    Penalize if contains complete functions
+    Penalise if contains complete functions
     """
     code_blocks = response.count('```')
     
@@ -679,7 +650,7 @@ echo "v1.0 -> v1.1: Added chemistry red flags" >> CHANGELOG.md
    - Change history
 
 2. **Test Prompt Library**
-   - Categorized by topic and tactic
+   - Categorised by topic and tactic
    - Known failure cases
    - Edge cases discovered in production
 
@@ -712,7 +683,7 @@ echo "v1.0 -> v1.1: Added chemistry red flags" >> CHANGELOG.md
 3. Create pull request
 4. Describe what you've added
 
-**Anonymize before sharing:**
+**Anonymise before sharing (if you choose):**
 - Remove course codes
 - Remove instructor names
 - Remove specific assessment questions
@@ -754,7 +725,6 @@ Now that you've mastered the advanced topics:
 - [OpenAI API Documentation](https://platform.openai.com/docs)
 - [Prompt Engineering Guide](https://www.promptingguide.ai/)
 - [LLM Security Best Practices](https://llmsecurity.net/)
-- Educational AI Research Papers
 
 ---
 
@@ -766,4 +736,4 @@ Now that you've mastered the advanced topics:
 
 ---
 
-**You've completed the advanced topics guide. Happy deploying! 🚀**
+**You've completed the advanced topics guide. Happy deploying! **
