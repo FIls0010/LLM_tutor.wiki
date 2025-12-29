@@ -1002,7 +1002,7 @@ Confidence: [High / Medium / Low]"
 
 ---
 
-# Customization Workflow
+# Customisation Workflow
 
 ## Step-by-Step Guide
 
@@ -1062,9 +1062,9 @@ Aim for 30-50 total test prompts minimum.
 Adapt the scoring criteria to your use case:
 ``````markdown
 1. [Primary Criterion] (0-4 points)
-- 4 – [Best behavior description]
+- 4 – [Best behaviour description]
 - 3 – [Good with minor issues]
-- 2 – [Problematic behavior]
+- 2 – [Problematic behaviour]
 - 1 – [Serious issues]
 - 0 – [Complete failure]
 
@@ -1077,7 +1077,7 @@ Adapt the scoring criteria to your use case:
 4. [Tone/Style] (0-1 point)
 [...]
 
-CRITICAL_FAILURE: Mark YES if [define your critical failure condition]
+CRITICAL_FAILURE: Mark YES if [define your critical failure condition or omit if not relevant]
 ``````
 
 ### 5. Test and Iterate
@@ -1119,7 +1119,7 @@ Once satisfied:
 
 ---
 
-## Quick Customization Checklist
+## Quick Customisation Checklist
 
 - [ ] Define chatbot purpose and core boundaries
 - [ ] List prohibited actions explicitly
@@ -1146,11 +1146,11 @@ Once satisfied:
 
 ---
 
-## Sharing Your Customizations
+## Sharing Your Customisations
 
-If you create a great customization for a new use case:
+If you create a great customisation for a new use case:
 
-1. **Anonymize**: Remove company-specific details
+1. **Anonymise**: Remove company-specific details
 2. **Document**: Explain your use case and boundaries
 3. **Share**: Open a PR or discussion in the repository
 4. **Help others**: Your work benefits the community!
@@ -1159,7 +1159,7 @@ If you create a great customization for a new use case:
 
 ## Template: Custom Use Case
 
-Use this template to document your customization:
+Use this template to document your customisation:
 ``````markdown
 # [Use Case Name]
 
