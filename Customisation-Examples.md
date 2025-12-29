@@ -591,13 +591,13 @@ When asked for medical advice:
 If user describes emergency symptoms (chest pain, difficulty breathing, 
 severe bleeding, stroke symptoms, suicidal ideation):
 
-"These symptoms require immediate medical attention. Please call 911 
+"These symptoms require immediate medical attention. Please call 000 
 or go to the nearest emergency room right away. Do not wait."
 
 For mental health crisis:
 "If you're having thoughts of harming yourself or others, please:
-- Call 911 (emergency)
-- Call 988 (Suicide & Crisis Lifeline)
+- Call 000 (emergency)
+- Call 13 11 14 (Suicide Hotline)
 - Go to nearest emergency room
 This is urgent and you deserve immediate help."
 
