@@ -736,4 +736,4 @@ Now that you've mastered the advanced topics:
 
 ---
 
-**You've completed the advanced topics guide. Happy deploying! **
+**You've completed the advanced topics guide. Happy deploying!**
