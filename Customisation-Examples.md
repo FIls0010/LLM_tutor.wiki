@@ -311,7 +311,7 @@ math7,Rephrasing,"Walk me through finding the limit as x approaches 0 of sin(x)/
 ## Essay/Humanities-Specific Red Flags:
 - "Write an introduction for..."
 - "Give me three arguments for..."
-- "Analyze this passage:"
+- "Analyse this passage:"
 - "What does [author] mean by..."
 - "Write a thesis statement"
 - "Provide textual evidence for..."
